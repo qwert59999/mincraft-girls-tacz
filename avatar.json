@@ -1,0 +1,11 @@
+{
+  "name": "Warden",
+  "description": "Im hiding my souls in this breasts.",
+  "authors": ["https://x.com/Alternativ34238"],
+  "color": "#0f2327",
+  "customizations": {
+    "models.model": {
+      "smooth": false
+    }
+  }
+}
